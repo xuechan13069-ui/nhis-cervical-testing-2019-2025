@@ -1,0 +1,63 @@
+group,variable,category,n,weighted_pct
+"Routine age, 21–65 y",race_eth,Hispanic,6104.0,20.32679960853139
+"Routine age, 21–65 y",race_eth,NH White,20399.0,56.15448935376423
+"Routine age, 21–65 y",race_eth,NH Black,4225.0,13.1292611258065
+"Routine age, 21–65 y",race_eth,NH Asian,2546.0,7.277407477653515
+"Routine age, 21–65 y",race_eth,NH AIAN,545.0,1.550079954005874
+"Routine age, 21–65 y",race_eth,NH Other/multiple,543.0,1.5584677052422922
+"Routine age, 21–65 y",race_eth,Unknown,1.0,0.0034947749962061284
+"Routine age, 21–65 y",education,<High school,2249.0,8.36606590033777
+"Routine age, 21–65 y",education,High school/GED,7072.0,23.19918543134231
+"Routine age, 21–65 y",education,Some college/associate,9381.0,28.21790956517707
+"Routine age, 21–65 y",education,Bachelor+,15537.0,39.72374367446436
+"Routine age, 21–65 y",education,Unknown,124.0,0.493095428678488
+"Routine age, 21–65 y",insurance,Insured,30987.0,88.76296813543776
+"Routine age, 21–65 y",insurance,Uninsured,3319.0,11.00476338928636
+"Routine age, 21–65 y",insurance,Unknown,57.0,0.2322684752758896
+"Routine age, 21–65 y",usual_care,Yes,27855.0,80.02895369207906
+"Routine age, 21–65 y",usual_care,No,6496.0,19.93001765179448
+"Routine age, 21–65 y",usual_care,Unknown,12.0,0.041028656126481565
+"Routine age, 21–65 y",age_cat,21-29,6062.0,23.309687989935604
+"Routine age, 21–65 y",age_cat,30-39,9280.0,25.618406496452234
+"Routine age, 21–65 y",age_cat,40-49,7390.0,21.48812719096909
+"Routine age, 21–65 y",age_cat,50-65,11631.0,29.583778322643067
+"Routine age, 21–65 y",age_cat,71-74,0.0,0.0
+"Routine age, 21–65 y",age_cat,75-79,0.0,0.0
+"Routine age, 21–65 y",age_cat,80-84,0.0,0.0
+"Routine age, 21–65 y",age_cat,85+,0.0,0.0
+"Routine age, 21–65 y",poverty_mi_mean,<=138% FPL,6385.7,18.566285329593015
+"Routine age, 21–65 y",poverty_mi_mean,139-250% FPL,6336.1,19.516100494258765
+"Routine age, 21–65 y",poverty_mi_mean,251-400% FPL,6974.2,20.653183430991835
+"Routine age, 21–65 y",poverty_mi_mean,>400% FPL,14667.0,41.26443074515637
+"Routine age, 21–65 y",poverty_mi_mean,Unknown,0.0,0.0
+"Older age, ≥71 y",race_eth,Hispanic,494.0,9.637215425206191
+"Older age, ≥71 y",race_eth,NH White,5931.0,73.70907605926467
+"Older age, ≥71 y",race_eth,NH Black,610.0,8.890135164963542
+"Older age, ≥71 y",race_eth,NH Asian,312.0,6.316490082052626
+"Older age, ≥71 y",race_eth,NH AIAN,76.0,0.964897511094938
+"Older age, ≥71 y",race_eth,NH Other/multiple,32.0,0.48218575741803593
+"Older age, ≥71 y",race_eth,Unknown,0.0,0.0
+"Older age, ≥71 y",education,<High school,840.0,15.28462571388099
+"Older age, ≥71 y",education,High school/GED,2123.0,30.105952374799212
+"Older age, ≥71 y",education,Some college/associate,2063.0,26.15556177925323
+"Older age, ≥71 y",education,Bachelor+,2405.0,27.801956555902468
+"Older age, ≥71 y",education,Unknown,24.0,0.6519035761641032
+"Older age, ≥71 y",insurance,Insured,7426.0,99.39770023751669
+"Older age, ≥71 y",insurance,Uninsured,23.0,0.4914704353759306
+"Older age, ≥71 y",insurance,Unknown,6.0,0.11082932710738404
+"Older age, ≥71 y",usual_care,Yes,6989.0,93.57678249841574
+"Older age, ≥71 y",usual_care,No,462.0,6.3838859749993455
+"Older age, ≥71 y",usual_care,Unknown,4.0,0.03933152658491635
+"Older age, ≥71 y",age_cat,21-29,0.0,0.0
+"Older age, ≥71 y",age_cat,30-39,0.0,0.0
+"Older age, ≥71 y",age_cat,40-49,0.0,0.0
+"Older age, ≥71 y",age_cat,50-65,0.0,0.0
+"Older age, ≥71 y",age_cat,71-74,2502.0,35.483744332730616
+"Older age, ≥71 y",age_cat,75-79,2174.0,29.38546010088777
+"Older age, ≥71 y",age_cat,80-84,1407.0,18.103051602162502
+"Older age, ≥71 y",age_cat,85+,1372.0,17.027743964219113
+"Older age, ≥71 y",poverty_mi_mean,<=138% FPL,1393.1,18.347807613926324
+"Older age, ≥71 y",poverty_mi_mean,139-250% FPL,2015.5,26.460648468757693
+"Older age, ≥71 y",poverty_mi_mean,251-400% FPL,1617.1,21.800087561171832
+"Older age, ≥71 y",poverty_mi_mean,>400% FPL,2429.3,33.391456356144154
+"Older age, ≥71 y",poverty_mi_mean,Unknown,0.0,0.0

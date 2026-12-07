@@ -1,0 +1,15 @@
+check,metric,n,max_absolute_difference,tolerance,pass_check
+annual_crude,n,21,0.0,1e-10,True
+annual_crude,estimate,21,5.551115123125783e-16,1e-10,True
+annual_crude,se,21,7.806255641895632e-17,1e-10,True
+annual_crude,df,21,0.0,1e-10,True
+model_coefficients_and_SE,beta,2574,2.500197826549311e-10,1e-06,True
+model_coefficients_and_SE,se,2574,3.9098132542658703e-07,1e-06,True
+margins_by_imputation,estimate,924,2.6082469517518803e-12,1e-06,True
+margins_by_imputation,se,924,2.1612108960095133e-09,1e-06,True
+margins_Rubin_pooling,estimate,84,2.4700796963372795e-12,1e-06,True
+margins_Rubin_pooling,se,84,1.878315298436961e-09,1e-06,True
+contrasts_by_imputation,estimate,924,1.1506004482519927e-12,1e-06,True
+contrasts_by_imputation,se,924,2.942433494773633e-09,1e-06,True
+contrasts_Rubin_pooling,estimate,84,1.0993012056204066e-12,1e-06,True
+contrasts_Rubin_pooling,se,84,2.562677101775046e-09,1e-06,True

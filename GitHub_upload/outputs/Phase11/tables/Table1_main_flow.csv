@@ -1,0 +1,9 @@
+year,group,sample_adult_n,female_age_n,cervical_cancer_history_n,cervical_cancer_status_unknown_n,hyst_unknown_n,other_hyst_status_n,screening_status_unknown_n,analytic_n,weighted_population
+2019,G1_underscreened_21_65_no_hyst,31997,11763,152,19,111,1676,131,9674,79501166.567
+2019,G3_recent_71plus_no_hyst,31997,3438,32,14,44,1490,80,1778,9445813.917
+2021,G1_underscreened_21_65_no_hyst,29482,10909,122,12,172,1356,109,9138,80976152.33199999
+2021,G3_recent_71plus_no_hyst,29482,3416,25,8,79,1361,88,1855,10900348.668
+2023,G1_underscreened_21_65_no_hyst,29522,10475,118,17,186,1337,90,8727,81324410.201
+2023,G3_recent_71plus_no_hyst,29522,3685,39,7,63,1480,64,2032,11390857.781
+2025,G1_underscreened_21_65_no_hyst,24215,8108,79,8,118,1009,70,6824,82804118.553
+2025,G3_recent_71plus_no_hyst,24215,3225,23,12,51,1295,54,1790,11889145.435

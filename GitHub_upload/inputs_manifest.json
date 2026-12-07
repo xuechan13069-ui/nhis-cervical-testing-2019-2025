@@ -1,0 +1,58 @@
+[
+  {
+    "year": 2019,
+    "file": "adult19csv.zip",
+    "bytes": 4372417,
+    "sha256": "fc105b045c46d871b029c5e6cefa797450fff9e4610fdc9a29e2af3137f16917",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2019/adult19csv.zip"
+  },
+  {
+    "year": 2019,
+    "file": "adultinc19csv.zip",
+    "bytes": 1360766,
+    "sha256": "438a5177fd223c29dd58fc398b5e56966e0f7bcf7d864b6cba94a59eadb926de",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2019/adultinc19csv.zip"
+  },
+  {
+    "year": 2021,
+    "file": "adult21csv.zip",
+    "bytes": 4395751,
+    "sha256": "6e71f5a34115f9aef51304957c08b6db7a91f8a0a6eb3d9d21cd4f254cbdbf78",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2021/adult21csv.zip"
+  },
+  {
+    "year": 2021,
+    "file": "adultinc21csv.zip",
+    "bytes": 1005640,
+    "sha256": "08f489d0cadd33950c58146a01651f8862d7b438e868d70c1c015f29b123200d",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2021/adultinc21csv.zip"
+  },
+  {
+    "year": 2023,
+    "file": "adult23csv.zip",
+    "bytes": 4780657,
+    "sha256": "e6f0918e683e1d756e4298470737b4c99777e8a90ea9ee7488544b917f058585",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2023/adult23csv.zip"
+  },
+  {
+    "year": 2023,
+    "file": "adultinc23csv.zip",
+    "bytes": 1003467,
+    "sha256": "2d62c27a4d7b6651b41e7f122ee57a5ab5828323e7752eee4b8adf7adb53e28c",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2023/adultinc23csv.zip"
+  },
+  {
+    "year": 2025,
+    "file": "adult25csv.zip",
+    "bytes": 3579199,
+    "sha256": "94d5477ffc3a03e292a3000da8eb5ad71626ae8032bbaa98c9711b7a3b572570",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2025/adult25csv.zip"
+  },
+  {
+    "year": 2025,
+    "file": "adultinc25csv.zip",
+    "bytes": 808371,
+    "sha256": "861bd254d29a375ae276539efe73775374f9205e5b4933ace2f07aa588d42535",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2025/adultinc25csv.zip"
+  }
+]
